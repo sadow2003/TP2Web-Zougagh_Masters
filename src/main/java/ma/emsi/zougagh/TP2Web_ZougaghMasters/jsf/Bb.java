@@ -132,7 +132,6 @@ public class Bb implements Serializable {
 
         // Si c’est la première question, définir le rôle système
         if (this.conversation.isEmpty()) {
-            // Appel au nouveau client
             llmClient.setSystemRole(this.roleSysteme);
             this.roleSystemeChangeable = false;
         }

@@ -16,20 +16,17 @@ import jakarta.enterprise.context.ApplicationScoped; // Pour l'injection
  */
 @ApplicationScoped
 public class LlmClient {
-
+    private String apiKey;
     private String systemRole;
     private final Assistant assistant;
     private final ChatMemory chatMemory;
-
+V
     /**
      * Constructeur de LlmClient.
      * Initialise le modèle (Gemini), la mémoire et l'assistant (AIService).
      */
     public LlmClient() {
-        // 1. Récupérer la clé API depuis les variables d'environnement
-        // Note : Le TP mentionne "clé OpenAI" par habitude, mais nous utilisons Gemini.
-        // Assurez-vous de définir GEMINI_API_KEY dans votre environnement.
-        String apiKey = System.getenv("TP2_ZougaghMounsif");
+        apiKey = System.getenv("TP2_ZougaghMounsif");
         if (apiKey == null || apiKey.isEmpty()) {
             throw new RuntimeException("La variable d'environnement GEMINI_API_KEY n'est pas définie.");
         }
