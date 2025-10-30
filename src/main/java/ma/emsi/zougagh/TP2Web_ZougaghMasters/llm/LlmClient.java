@@ -20,7 +20,6 @@ public class LlmClient {
     private String systemRole;
     private final Assistant assistant;
     private final ChatMemory chatMemory;
-V
     /**
      * Constructeur de LlmClient.
      * Initialise le modèle (Gemini), la mémoire et l'assistant (AIService).
