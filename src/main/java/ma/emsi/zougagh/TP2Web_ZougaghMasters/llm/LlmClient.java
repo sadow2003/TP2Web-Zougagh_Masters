@@ -23,6 +23,7 @@ public class LlmClient {
     /**
      * Constructeur de LlmClient.
      * Initialise le modèle (Gemini), la mémoire et l'assistant (AIService).
+     *
      */
     public LlmClient() {
         apiKey = System.getenv("TP2_ZougaghMounsif");
